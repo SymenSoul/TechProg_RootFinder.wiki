@@ -15,3 +15,5 @@
 # Документация
 
 [Стратегия тестирования](https://docs.google.com/spreadsheets/d/1O9qOiZkD5WcOdezRvjzE0XTh1WIunrzP/edit?usp=sharing&ouid=108251665737932010768&rtpof=true&sd=true)
+
+[Docker](https://github.com/SymenSoul/TechProg_RootFinder/blob/main/Docker/Dockerfile)
