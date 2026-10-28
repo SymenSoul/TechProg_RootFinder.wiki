@@ -9,4 +9,4 @@
 
 Шаханов Умар (ummmar86)
 
-# Структура Git
+# [Структура Git](https://drive.google.com/file/d/1kHB6YnPjgVMQvfqm4tI1fXDnN6dP0bbp/view?usp=sharing)
