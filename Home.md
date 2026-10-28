@@ -10,3 +10,4 @@
 Шаханов Умар (ummmar86)
 
 # [Структура Git](https://drive.google.com/file/d/1kHB6YnPjgVMQvfqm4tI1fXDnN6dP0bbp/view?usp=sharing)
+Состоит из 4 веток ведущих в develop и из которого мы добавляем все файлы в main, который будет находиться в репозитории. 
