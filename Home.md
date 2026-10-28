@@ -20,3 +20,5 @@
 [Диаграмма классов для сервера](https://drive.google.com/file/d/1hE3rIx1SizhSbqby3J6CU1i2D_1joaHp/view?usp=sharing)
 
 [Диаграмма классов для клиента](https://drive.google.com/file/d/1P07d7Gi5GpYIlG5bTW0WCtPA6mOUvxzW/view?usp=sharing)
+
+[UseCase](https://drive.google.com/file/d/1B3_-5Q_8QELz65ZKfhbbckU7zSktO21f/view?usp=sharing)
