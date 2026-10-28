@@ -17,6 +17,7 @@
 [Стратегия тестирования](https://docs.google.com/spreadsheets/d/1O9qOiZkD5WcOdezRvjzE0XTh1WIunrzP/edit?usp=sharing&ouid=108251665737932010768&rtpof=true&sd=true)
 
 [Docker](https://github.com/SymenSoul/TechProg_RootFinder/blob/main/Docker/Dockerfile)
+
 [Диаграмма классов для сервера](https://drive.google.com/file/d/1hE3rIx1SizhSbqby3J6CU1i2D_1joaHp/view?usp=sharing)
 
 [Диаграмма классов для клиента](https://drive.google.com/file/d/1P07d7Gi5GpYIlG5bTW0WCtPA6mOUvxzW/view?usp=sharing)
